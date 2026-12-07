@@ -1,0 +1,10 @@
+# real config: holds the Slack webhook
+lws-monitor.env
+*.env
+!lws-monitor.env.example
+
+# runtime
+state.json
+*.tmp
+__pycache__/
+*.pyc

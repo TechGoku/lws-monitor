@@ -1,0 +1,10 @@
+[Unit]
+Description=beldex-lws health/sync check
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/lws-monitor.env
+ExecStart=/usr/bin/python3 /opt/lws-monitor/lws_monitor.py -c ""
+StateDirectory=lws-monitor
+DynamicUser=yes
